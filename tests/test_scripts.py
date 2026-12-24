@@ -82,7 +82,8 @@ class Hook(unittest.TestCase):
     hook = os.path.join(ROOT, "hooks", "check_reply.py")
 
     def reply(self, text, tool=None, skill=SKILL, active=False):
-        entries = [{"type": "user", "message": {"content": "please use " + SKILL}}]
+        entries = [{"type": "assistant", "message": {"content": [{"type": "tool_use", "name": "Skill", "input": {"skill": SKILL}}]}},
+                   {"type": "user", "message": {"content": "hello"}}]
         if tool:
             entries.append({"type": "assistant", "message": {"content": [{"type": "tool_use", "name": tool, "input": {}}]}})
         entries.append({"type": "assistant", "message": {"content": [{"type": "text", "text": text}]}})
@@ -90,6 +91,17 @@ class Hook(unittest.TestCase):
             f.write("\n".join(json.dumps(e) for e in entries))
         r = run(self.hook, skill, stdin=json.dumps({"transcript_path": f.name, "stop_hook_active": active}))
         return r.stdout.strip()
+
+    def test_mention_is_not_use(self):
+        two = "Which framework do you use? Is the test suite green?"
+        for first in ({"type": "system", "cwd": "/Users/x/" + SKILL}, {"type": "user", "message": {"content": "look at the folder " + SKILL}},
+                      {"type": "attachment", "attachment": {"content": SKILL + ": a skill you can use"}}):
+            entries = [first, {"type": "user", "message": {"content": "fix my bug"}},
+                       {"type": "assistant", "message": {"content": [{"type": "text", "text": two}]}}]
+            with tempfile.NamedTemporaryFile("w", suffix=".jsonl", delete=False) as f:
+                f.write("\n".join(json.dumps(e) for e in entries))
+            r = run(self.hook, SKILL, stdin=json.dumps({"transcript_path": f.name}))
+            self.assertEqual(r.stdout.strip(), "")
 
     def test_one_question_passes(self):
         self.assertEqual(self.reply("What type of practice is it?"), "")

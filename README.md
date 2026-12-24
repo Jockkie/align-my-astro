@@ -4,7 +4,7 @@
 
 *Part of [Jockkie Studio's](https://www.jockkie.com) open-source skills. I do the geeking. You get the easy part.*
 
-> **Version 0.1.0, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/align-my-astro/issues/new/choose).
+> **Version 0.1.3, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/align-my-astro/issues/new/choose).
 
 A daily reflection skill that weaves Western astrology, the Maya Tzolk'in and Chinese astrology into one reading of today and the past few days, with the moon phase underneath and, if you share them, your dreams. It calculates your profile from your birth date, time and place, and never predicts outcomes: it offers themes, one question and one small practice.
 

@@ -2,6 +2,13 @@
 
 All notable changes to Align My Astro are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.3] - 2026-12-24
+
+### Fixed
+
+- The Claude Code guard only acts when the skill was really used in the session. A folder with the same name, or the skill being mentioned, no longer sets it off.
+- Removed a link to a repository that is not public.
+
 ## [0.1.2] - 2026-11-23
 
 ### Added
