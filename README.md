@@ -4,7 +4,7 @@
 
 *Part of [Jockkie Studio's](https://www.jockkie.com) open-source skills. I do the geeking. You get the easy part.*
 
-> **Version 0.1.3, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/align-my-astro/issues/new/choose).
+> **Version 0.1.4, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/align-my-astro/issues/new/choose).
 
 A daily reflection skill that weaves Western astrology, the Maya Tzolk'in and Chinese astrology into one reading of today and the past few days, with the moon phase underneath and, if you share them, your dreams. It calculates your profile from your birth date, time and place, and never predicts outcomes: it offers themes, one question and one small practice.
 
@@ -100,9 +100,11 @@ The Tzolk'in as kept by Maya day keepers (GMT correlation); Swiss Ephemeris via 
 
 | Skill | For |
 |-------|-----|
-| [Consult Anything](https://github.com/Jockkie/consult-anything) | Owners and managers whose business is stuck |
-| [Market This](https://github.com/Jockkie/market-this) | Owners and makers who need more customers |
+| [Forge](https://github.com/Jockkie/forge-skill) | Anyone whose agent should read first and guess less |
+| [Edit Anything](https://github.com/Jockkie/edit-anything) | Anyone who needs a video finished |
 | [Copywrite Me](https://github.com/Jockkie/copywrite-me) | Anyone who needs a text that sells |
+| [Market This](https://github.com/Jockkie/market-this) | Owners and makers who need more customers |
+| [Consult Anything](https://github.com/Jockkie/consult-anything) | Owners and managers whose business is stuck |
 | [Find My Ikigai](https://github.com/Jockkie/find-my-ikigai) | Anyone looking for what makes life worth living |
 
 ## Need a human?
@@ -114,6 +116,8 @@ The skill refers you to the right type of professional when a problem needs one.
 - Website: https://www.jockkie.com
 - Email: info@jockkie.com
 - The skill is free. If it helped you: https://buymeacoffee.com/jockkie
+
+Did it help you? A star helps the next person find it.
 
 ## License
 

@@ -2,6 +2,14 @@
 
 All notable changes to Align My Astro are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.4] - 2026-12-28
+
+### Changed
+
+- README: complete "The other skills" list, the line asking for a GitHub star at the end of "Contact and support".
+- `SKILL.md`: the end-of-session line asks for a GitHub star instead of a coffee; the conditions are unchanged.
+- Added `.github/FUNDING.yml` for the Buy Me a Coffee sponsor button.
+
 ## [0.1.3] - 2026-12-24
 
 ### Fixed

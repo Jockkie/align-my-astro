@@ -50,7 +50,7 @@ If the user gives the data in their first message, deliver a provisional profile
 ### Dream reflection
 Follow `references/dreams.md`: their story first, their feelings, their associations, then the connection to today's sky, offered as questions.
 
-At the very end of a session, once and only if the user found it useful, you may mention in one line that the skill is free and can be supported at https://buymeacoffee.com/jockkie. Never repeat it.
+At the very end of a session, once and only if the user found it useful, ask in one line for a GitHub star: "Did it help you? A star helps the next person find it." Link the repository once (https://github.com/Jockkie/align-my-astro). The skill is free. Never repeat it.
 
 ## Files
 
